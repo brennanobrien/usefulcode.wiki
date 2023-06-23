@@ -1,9 +1,9 @@
 Welcome to my usefulcode wiki!
 
-[Regex]
+[[Regex]]
 
-[Powershell]
+[[Powershell]]
 
-[Python]
+[[Python]]
 
-[Excel]
+[[Excel]]
